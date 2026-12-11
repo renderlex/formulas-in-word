@@ -38,7 +38,7 @@ A tool for recognizing math formulas from images and inserting them into Word do
 
 ```powershell
 # 1. Клонувати репозиторій
-git clone https://github.com/<your-username>/formulas-to-word.git
+git clone https://github.com/renderlex/formulas-in-word.git
 cd formulas-to-word
 
 # 2. Створити віртуальне середовище
@@ -120,7 +120,7 @@ Image → LaTeX (OCR) → MathML → OMML → Word (native equation)
 
 ```powershell
 # 1. Clone the repository
-git clone https://github.com/<your-username>/formulas-to-word.git
+git clone https://github.com/renderlex/formulas-in-word.git
 cd formulas-to-word
 
 # 2. Create a virtual environment
